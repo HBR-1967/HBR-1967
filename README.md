@@ -1,8 +1,18 @@
 # Hi, I'm Holger 👋
 
+<p align="left">
+  <img src="https://img.shields.io/badge/AI-Strategy-blueviolet" />
+  <img src="https://img.shields.io/badge/AI-Governance-darkgreen" />
+  <img src="https://img.shields.io/badge/AI-Deployment-navy" />
+  <img src="https://img.shields.io/badge/SaaS-Cloud-blue" />
+  <img src="https://img.shields.io/badge/GTM-Leadership-orange" />
+  <img src="https://img.shields.io/badge/Emerging-Tech-teal" />
+  <img src="https://img.shields.io/badge/Enterprise-Scale-critical" />
+</p>
+
 **AI & Emerging-Tech Operator | Commercial/Entrepreneurial Mindset | Trusted Solutions for Regulated Environments**
 
-I build and scale practical, safe and high-impact AI and SaaS solutions for enterprise and regulated industries.  
+I drive adoption and scale practical, safe and high-impact AI and SaaS solutions for enterprise and regulated industries.  
 With 15+ years of experience leading international software and IT-service organizations, I combine technical understanding with commercial execution, GTM strategy and operational leadership.
 
 My work focuses on:
